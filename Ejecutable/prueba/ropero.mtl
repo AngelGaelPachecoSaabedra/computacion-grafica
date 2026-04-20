@@ -1,0 +1,70 @@
+newmtl ropero:lambert4SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd ALREDEDOR_initialShadingGroup_BaseColor.png
+Ni 1.00
+newmtl ropero:lambert9SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd ropero_doorknob_tokmak1_BaseColor.png
+Ni 1.00
+newmtl ropero:lambert13SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd cajoneslargos_DefaultMaterial_BaseColor.png
+Ni 1.00
+newmtl ropero:lambert14SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd cajonescortos_DefaultMaterial_BaseColor.png
+Ni 1.00
+newmtl ropero:lambert15SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd exteriorfrente_DefaultMaterial_BaseColor.png
+Ni 1.00
+newmtl ropero:lambert16SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd bordearriba_DefaultMaterial_BaseColor.png
+Ni 1.00
+newmtl ropero:lambert17SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd bordeabajo_DefaultMaterial_BaseColor.png
+Ni 1.00
+newmtl ropero:lambert18SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd exteriorlados_DefaultMaterial_BaseColor.png
+Ni 1.00
+newmtl ropero:lambert23SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd cuadroespejo_DefaultMaterial_Color_Map.png
+Ni 1.00
+newmtl ropero:lambert24SG
+illum 4
+Kd 0.00 0.00 0.00
+Ka 0.00 0.00 0.00
+Tf 1.00 1.00 1.00
+map_Kd piesespejo_DefaultMaterial_Color_Map.png
+Ni 1.00
